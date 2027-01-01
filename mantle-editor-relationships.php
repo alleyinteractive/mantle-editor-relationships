@@ -8,7 +8,7 @@
  * Author URI: https://github.com/alleyinteractive/mantle-editor-relationships
  * Requires at least: 6.6
  * Requires PHP: 8.4
- * Tested up to: 7.1
+ * Tested up to: 7.2
  *
  * Text Domain: mantle-editor-relationships
  * Domain Path: /languages/
